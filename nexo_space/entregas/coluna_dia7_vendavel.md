@@ -1,5 +1,5 @@
 # COLUNA DIA 7 - @COLUNADOCR
-Prob venda real Bayes: 1.8729%
+Prob venda real Bayes: 2.6078%
 Godel ancora: 210
 Schelling: Ubuntu 26.04 Resolute Raccoon 23-04-2026
 NexaLang: 
