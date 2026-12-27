@@ -1,5 +1,5 @@
-# CICLO 2026-12-23 21:47:06.129758 - hash d2dc6e1d
-Bayes: 0.02507739760555782
+# CICLO 2026-12-27 21:47:28.899520 - hash d2dc6e1d
+Bayes: 0.026134481909577942
 Compress: {'bits': 10, 'estados': 1024, 'tarefas_comprimidas': 1000}
 NexaLang executada
 Evolucao: cerebro reescreveu entregas 7 arquivos
